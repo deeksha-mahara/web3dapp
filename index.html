@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web3 Live Poll - Stellar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Web3 Live Poll</h1>
+            <button id="connectWallet" class="btn btn-primary">Connect Wallet</button>
+            <p id="walletAddress" class="wallet-address"></p>
+        </header>
+
+        <main>
+            <section class="poll-section">
+                <h2>Which option do you choose?</h2>
+                
+                <div class="options">
+                    <button id="optionA" class="btn btn-option" disabled>Option A</button>
+                    <button id="optionB" class="btn btn-option" disabled>Option B</button>
+                    <button id="optionC" class="btn btn-option" disabled>Option C</button>
+                </div>
+
+                <div id="statusMessage" class="status-message"></div>
+            </section>
+
+            <section class="results-section">
+                <h2>Poll Results</h2>
+                <div class="results">
+                    <div class="result-item">
+                        <span class="label">Option A</span>
+                        <span id="votesA" class="vote-count">0 votes</span>
+                    </div>
+                    <div class="result-item">
+                        <span class="label">Option B</span>
+                        <span id="votesB" class="vote-count">0 votes</span>
+                    </div>
+                    <div class="result-item">
+                        <span class="label">Option C</span>
+                        <span id="votesC" class="vote-count">0 votes</span>
+                    </div>
+                </div>
+                <p id="totalVotes" class="total-votes">Total Votes: 0</p>
+            </section>
+        </main>
+    </div>
+
+    <!-- 
+        Freighter Wallet Integration
+        Uses @stellar/freighter-api package (bundled with Vite)
+        User must have Freighter browser extension installed
+        Download: https://www.freighter.app/
+    -->
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>
